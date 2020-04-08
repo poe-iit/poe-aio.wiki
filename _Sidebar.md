@@ -6,12 +6,8 @@
  [System Overview](System-Overview)	
 
 # Software & Network
- [Interfaces](Interfaces)	
-
- [XML specification](XML-specification)	
-
- [Test_create tool](Test_create-tool)	
-
+ [Devices](Devices)	
+ [Code Design](Code-Design)
 # Electrical Hardware
  [Electrical Hardware](Electrical-Hardware)	
 
