@@ -5,14 +5,14 @@
 
  [System Overview](System-Overview)	
 
-# Test Design	
+# Software/Network Configuration
  [Interfaces](Interfaces)	
 
  [XML specification](XML-specification)	
 
  [Test_create tool](Test_create-tool)	
 
-# Running a test	
+# Electrical Hardware
  [Local test](Local-test)	
 
  [Remote test](Remote-test)	
@@ -21,9 +21,5 @@
 
  [Sample rate](Sample-rate)	
 
-# Other	
- [Analysis and diagnostics](Analysis-and-diagnostics)	
-
- [Troubleshooting](Troubleshooting)
 
   
