@@ -13,6 +13,6 @@
  [Test_create tool](Test_create-tool)	
 
 # Electrical Hardware
- [Electrical Hardware](Electrical Hardware)	
+ [Electrical Hardware](Electrical-Hardware)	
 
   
