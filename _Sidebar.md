@@ -1,9 +1,8 @@
-# Overview
-### [Quick start](Quick-start)	 
+# Overview 
 
  [Home](Home)	
 
- [System Overview](System-Overview)	
+ ### [System Overview](System-Overview)	
 
 # Software & Network
  [Interfaces](Interfaces)	
