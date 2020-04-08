@@ -5,7 +5,7 @@
 
  [System Overview](System-Overview)	
 
-# Software/Network
+# Software & Network
  [Interfaces](Interfaces)	
 
  [XML specification](XML-specification)	
