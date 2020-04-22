@@ -15,8 +15,9 @@ These devices are supplied with PoE power and/or interfaced with the network in 
 ## Hardware Control Pi
 This Raspberry Pi is in charge of accepting HTTP messages from the Web-Interface and Button clients and translating them into appropriate control signals to control the lights. The device is physically located on the ceiling of the original prototype. 
 
-The Raspberry Pi is connected to a 5-volt relay, which itself is connected to the Hubbel PowerHUBB control device. The 5-volt relay will excite outputs based on the input from the Raspberry Pi, and these outputs will signal to the Hubbel Powerhub what lights to be turned on, according to the rules setup in the PowerHUBB's software See [Hubbel PowerHUBB ](#Asus-Router)for more information. 
+The Raspberry Pi is connected to a 5-volt relay, which itself is connected to the Hubbel PowerHUBB control device. The 5-volt relay will excite outputs based on the input from the Raspberry Pi, and these outputs will signal to the Hubbel Powerhub what lights to be turned on, according to the rules setup in the PowerHUBB's software See [Hubbel PowerHUBB ](#Asus-Router) for more information. 
 
 The `golang` code that runs on this device is `client2.go`.
 ## Web-Interface Pi
+This Raspberry Pi is one of the two existing control devices that send HTTP requests to the Hardware [Hardware Control Pi](##Hardware-Control-Pi) in order to control the lighting system via the network. 
 ## Button Pi
