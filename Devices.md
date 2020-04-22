@@ -37,7 +37,7 @@ The `golang` code that runs on this device is `client1.go`. The code will monito
 These devices are in charge of physically powering or controlling the lighting system. They are controlled either directly by the [Network Client Devices](#Network-Client-Devices), or by proxy through another Hardware Device. 
 
 ## Hubbel PowerHUBB
-This device is controlled via various control pins. These control pins can trigger software defined rules that can be setup to turn on/off one or more lights. The rules can vary things physical parameters like brightness, or initiate lighting patterns (strobing etc.). 
+This device is controlled via various control pins. These control pins can trigger software defined rules that can be setup to turn on/off one or more lights. The rules can vary physical parameters like brightness, or initiate lighting patterns (strobing etc.). 
 
 The PowerHUBB physically powers lights and is itself powered through PoE (check?). 
 TODO: More information here if it doesn't get replaced.
