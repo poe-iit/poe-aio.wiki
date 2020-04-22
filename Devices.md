@@ -19,5 +19,10 @@ The Raspberry Pi is connected to a 5-volt relay, which itself is connected to th
 
 The `golang` code that runs on this device is `client2.go`.
 ## Web-Interface Pi
-This Raspberry Pi is one of the two existing control devices that send HTTP requests to the Hardware [Hardware Control Pi](##Hardware-Control-Pi) in order to control the lighting system via the network. 
+This Raspberry Pi is one of the two existing control devices that send HTTP requests to the [Hardware Control Pi](##Hardware-Control-Pi) in order to control the lighting system via the network. It's user-interface is a simple Webapp.
+
+This Pi has a touchscreen display attached and is enclosed inside a 3D-printed case. The user can signal lighting for different emergencies based on what the user presses on the web-interface. This will send a 
+
+The `golang` code that runs on this device is `server.go`. This code will start both the Webapp frontend, which presents the user with 4 emergency types. Once the user chooses a type, the frontend will communicate the message selected to the backend HTTP server, which will then send the recieved emergency type to the [Hardware Control Pi](##Hardware-Control-Pi).
+
 ## Button Pi
