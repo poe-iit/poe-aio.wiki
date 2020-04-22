@@ -16,7 +16,7 @@ These devices are supplied with PoE power and interfaced with the network in ord
 ## Hardware Control Pi
 This Raspberry Pi is in charge of accepting HTTP messages from the Web-Interface and Button clients and translating them into appropriate control signals to control the lights. The device is physically located on the ceiling of the original prototype. 
 
-The Raspberry Pi is connected to a 5-volt relay, which itself is connected to the Hubbel PowerHUBB control device. The 5-volt relay will excite outputs based on the input from the Raspberry Pi, and these outputs will signal to the Hubbel Powerhub what lights to be turned on, according to the rules setup in the PowerHUBB's software See [Hubbel PowerHUBB ](#Hubbel-PowerHUBB) for more information. 
+The Raspberry Pi is connected to a 5-volt relay, which itself is connected to the Hubbel PowerHUBB control device. The 5-volt relay will excite outputs based on the input from the Raspberry Pi, and these outputs will signal to the Hubbel Powerhub what lights to be turned on, according to the rules setup in the PowerHUBB's software See [Hubbel PowerHUBB ](#Original-Prototype---Hubbel-PowerHUBB) for more information. 
 
 The `golang` code that runs on this device is `client2.go`. This code will start an HTTP server that will listen for requests from client devices. Once a request is recieved, it will extract the `emergencyType` from the recieved POST request. The appropriate GPIO pins (connected to the 5v-relay) will then be set accordingly.
 
@@ -36,8 +36,10 @@ The `golang` code that runs on this device is `client1.go`. The code will monito
 # Hardware Devices
 These devices are in charge of physically powering or controlling the lighting system. They are controlled either directly by the [Network Client Devices](#Network-Client-Devices), or by proxy through another Hardware Device. 
 
-## Hubbel PowerHUBB
+## Original Prototype - Hubbel PowerHUBB
 This device is controlled via various control pins. These control pins can trigger software defined rules that can be setup to turn on/off one or more lights. The rules can vary physical parameters like brightness, or initiate lighting patterns (strobing etc.). 
 
-The PowerHUBB physically powers lights and is itself powered through PoE (check?). 
+The PowerHUBB physically powers lights and is itself powered through PoE (check?). It is the foundation for the original prototype, where it was used to trigger appropriate LED strips of different color according to an Emergency Type. It is being considered for replacement due to its inability to provide the control signals for the RGB LED strip(s) in the second prototype. 
+
 TODO: More information here if it doesn't get replaced.
+
