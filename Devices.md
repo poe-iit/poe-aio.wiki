@@ -12,6 +12,7 @@ The router is wireless, so personal computers can be connected to the same netwo
 These devices are supplied with PoE power and/or interfaced with the network in order to communicate with each other. They control the lighting system either directly, or through one of the Hardware Devices. They communicate with the [Hardware Devices](#Hardware-Devices) and each other via the network created by the [Network Infrastructure Devices](#Network-Infrastructure-Devices).
 
 **Note**: None of these devices inherently support PoE - one of the Interface Devices must be used to take a PoE injected ethernet cable and produce separate power (in various form factors) and (normal) Ethernet.
+
 ## Hardware Control Pi
 This Raspberry Pi is in charge of accepting HTTP messages from the Web-Interface and Button clients and translating them into appropriate control signals to control the lights. The device is physically located on the ceiling of the original prototype. 
 
@@ -20,7 +21,7 @@ The Raspberry Pi is connected to a 5-volt relay, which itself is connected to th
 The `golang` code that runs on this device is `client2.go`. This code will start an HTTP server that will listen for requests from client devices. Once a request is recieved, it will extract the `emergencyType` from the recieved POST request. The appropriate GPIO pins (connected to the 5v-relay) will then be set accordingly.
 
 ## Web-Interface Pi
-This Raspberry Pi is one of the two existing control devices that send HTTP requests to the [Hardware Control Pi](##Hardware-Control-Pi) in order to control the lighting system via the network. Its user-interface is a simple Webapp.
+This Raspberry Pi is one of the two existing control devices that send HTTP requests to the [Hardware Control Pi](#Hardware-Control-Pi) in order to control the lighting system via the network. Its user-interface is a simple Webapp.
 
 This Pi has a touchscreen display attached and is enclosed inside a 3D-printed case. The user can signal lighting for different emergencies based on what the user presses on the web-interface. 
 
