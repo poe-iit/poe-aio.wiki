@@ -1,4 +1,4 @@
-# Infrastructure Devices
+# Network Infrastructure Devices
 These devices are the prerequisite devices to enable the PoE system. 
 ## Cisco Switch
 This device serves as a PoE injector, supplying any attached PoE capable devices with both power and data connection. Note that this is a switch, not a router: the switch does not deal in the realm of "IP addresses," meaning if the connected devices need to be connected to the internet, a router must be used (i.e. the Asus Router below). 
@@ -8,7 +8,13 @@ This is a typical consumer wireless router, which is connected to the internet v
 
 The router is wireless, so personal computers can be connected to the same network as PoE devices without a wired connection. This is useful for using SSH to configure any of the various Raspberry Pis found in the system. 
 
-# Client Devices
-These devices are those actually being either supplied with PoE power, or interfaced with the network in order to communicate with each other, or, for most devices, some combination of both. 
+# Network Client Devices
+These devices are those actually being either supplied with PoE power or interfaced with the network in order to communicate with each other, or, for most devices, some combination of both. 
 
 **Note**: None of these devices inherently support PoE - one of the devices found in the interface devices must be used to take a PoE injected ethernet cable and produce separate power (in various form factors) and (normal) Ethernet.
+## Hardware Control Pi
+This Raspberry Pi is in charge of accepting HTTP messages from the Web-Interface and Button clients and translating them into appropriate control signals to physically control the lights. This Raspberry Pi itself located on the ceiling of the original prototype. 
+
+The `golang` code that runs on this device is `client2.go`.
+## Web-Interface Pi
+## Button Pi
