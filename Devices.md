@@ -11,7 +11,7 @@ The router is wireless, so personal computers can be connected to the same netwo
 # Network Client Devices
 These devices are supplied with PoE power and/or interfaced with the network in order to communicate with each other. They control the lighting system either directly, or through one of the Hardware Devices. 
 
-**Note**: None of these devices inherently support PoE - one of the devices found in the interface devices must be used to take a PoE injected ethernet cable and produce separate power (in various form factors) and (normal) Ethernet.
+**Note**: None of these devices inherently support PoE - one of the Interface Devices must be used to take a PoE injected ethernet cable and produce separate power (in various form factors) and (normal) Ethernet.
 ## Hardware Control Pi
 This Raspberry Pi is in charge of accepting HTTP messages from the Web-Interface and Button clients and translating them into appropriate control signals to control the lights. This Raspberry Pi is physically located on the ceiling of the original prototype. 
 
