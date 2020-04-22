@@ -43,3 +43,5 @@ The PowerHUBB physically powers lights and is itself powered through PoE (check?
 
 TODO: More information here if it doesn't get replaced.
 
+
+## Prototype v2
