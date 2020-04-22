@@ -9,14 +9,14 @@ This is a typical consumer wireless router, which is connected to the internet v
 The router is wireless, so personal computers can be connected to the same network as PoE devices without a wired connection. This is useful for using SSH to configure any of the various Raspberry Pis found in the system. 
 
 # Network Client Devices
-These devices are supplied with PoE power and/or interfaced with the network in order to communicate with each other. They control the lighting system either directly, or through one of the Hardware Devices. They communicate with the [Hardware Devices](#Hardware-Devices) and each other via the network created by the [Network Infrastructure Devices](#Network-Infrastructure-Devices).
+These devices are supplied with PoE power and interfaced with the network in order to communicate with each other. They control the lighting system either directly, or through one of the Hardware Devices. They communicate with the [Hardware Devices](#Hardware-Devices) and each other via the network created by the [Network Infrastructure Devices](#Network-Infrastructure-Devices).
 
 **Note**: None of these devices inherently support PoE - one of the Interface Devices must be used to take a PoE injected ethernet cable and produce separate power (in various form factors) and (normal) Ethernet.
 
 ## Hardware Control Pi
 This Raspberry Pi is in charge of accepting HTTP messages from the Web-Interface and Button clients and translating them into appropriate control signals to control the lights. The device is physically located on the ceiling of the original prototype. 
 
-The Raspberry Pi is connected to a 5-volt relay, which itself is connected to the Hubbel PowerHUBB control device. The 5-volt relay will excite outputs based on the input from the Raspberry Pi, and these outputs will signal to the Hubbel Powerhub what lights to be turned on, according to the rules setup in the PowerHUBB's software See [Hubbel PowerHUBB ](#Asus-Router) for more information. 
+The Raspberry Pi is connected to a 5-volt relay, which itself is connected to the Hubbel PowerHUBB control device. The 5-volt relay will excite outputs based on the input from the Raspberry Pi, and these outputs will signal to the Hubbel Powerhub what lights to be turned on, according to the rules setup in the PowerHUBB's software See [Hubbel PowerHUBB ](#Hubbel-PowerHUBB) for more information. 
 
 The `golang` code that runs on this device is `client2.go`. This code will start an HTTP server that will listen for requests from client devices. Once a request is recieved, it will extract the `emergencyType` from the recieved POST request. The appropriate GPIO pins (connected to the 5v-relay) will then be set accordingly.
 
@@ -36,3 +36,8 @@ The `golang` code that runs on this device is `client1.go`. The code will monito
 # Hardware Devices
 These devices are in charge of physically powering or controlling the lighting system. They are controlled either directly by the [Network Client Devices](#Network-Client-Devices), or by proxy through another Hardware Device. 
 
+## Hubbel PowerHUBB
+This device is controlled via various control pins. These control pins can trigger software defined rules that can be setup to turn on/off one or more lights. The rules can vary things physical parameters like brightness, or initiate lighting patterns (strobing etc.). 
+
+The PowerHUBB physically powers lights and is itself powered through PoE (check?). 
+TODO: More information here if it doesn't get replaced.
