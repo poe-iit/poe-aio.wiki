@@ -13,7 +13,9 @@ These devices are those actually being either supplied with PoE power or interfa
 
 **Note**: None of these devices inherently support PoE - one of the devices found in the interface devices must be used to take a PoE injected ethernet cable and produce separate power (in various form factors) and (normal) Ethernet.
 ## Hardware Control Pi
-This Raspberry Pi is in charge of accepting HTTP messages from the Web-Interface and Button clients and translating them into appropriate control signals to physically control the lights. This Raspberry Pi itself located on the ceiling of the original prototype. 
+This Raspberry Pi is in charge of accepting HTTP messages from the Web-Interface and Button clients and translating them into appropriate control signals to control the lights. This Raspberry Pi is physically located on the ceiling of the original prototype. 
+
+The Raspberry Pi is connected to a 5-volt relay, which itself is connected to the Hubbel Powerhubb control device. The 5-volt relay will excite outputs based on the input from the Raspberry Pi, and these outputs will signal to the Hubbel Powerhub what needs to be turned on, according to the rules setup in the Powerhubb's software.
 
 The `golang` code that runs on this device is `client2.go`.
 ## Web-Interface Pi
