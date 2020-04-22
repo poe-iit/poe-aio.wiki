@@ -13,7 +13,7 @@ These devices are supplied with PoE power and/or interfaced with the network in 
 
 **Note**: None of these devices inherently support PoE - one of the Interface Devices must be used to take a PoE injected ethernet cable and produce separate power (in various form factors) and (normal) Ethernet.
 ## Hardware Control Pi
-This Raspberry Pi is in charge of accepting HTTP messages from the Web-Interface and Button clients and translating them into appropriate control signals to control the lights. This Raspberry Pi is physically located on the ceiling of the original prototype. 
+This Raspberry Pi is in charge of accepting HTTP messages from the Web-Interface and Button clients and translating them into appropriate control signals to control the lights. The device is physically located on the ceiling of the original prototype. 
 
 The Raspberry Pi is connected to a 5-volt relay, which itself is connected to the Hubbel PowerHUBB control device. The 5-volt relay will excite outputs based on the input from the Raspberry Pi, and these outputs will signal to the Hubbel Powerhub what lights to be turned on, according to the rules setup in the PowerHUBB's software See [Hubbel PowerHUBB ](#Asus-Router)for more information. 
 
