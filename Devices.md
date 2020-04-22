@@ -9,7 +9,7 @@ This is a typical consumer wireless router, which is connected to the internet v
 The router is wireless, so personal computers can be connected to the same network as PoE devices without a wired connection. This is useful for using SSH to configure any of the various Raspberry Pis found in the system. 
 
 # Network Client Devices
-These devices are those actually being either supplied with PoE power or interfaced with the network in order to communicate with each other, or, for most devices, some combination of both. 
+These devices are those being either supplied with PoE power and/or interfaced with the network in order to communicate with each other.
 
 **Note**: None of these devices inherently support PoE - one of the devices found in the interface devices must be used to take a PoE injected ethernet cable and produce separate power (in various form factors) and (normal) Ethernet.
 ## Hardware Control Pi
