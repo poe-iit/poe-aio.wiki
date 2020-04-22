@@ -9,7 +9,7 @@ This is a typical consumer wireless router, which is connected to the internet v
 The router is wireless, so personal computers can be connected to the same network as PoE devices without a wired connection. This is useful for using SSH to configure any of the various Raspberry Pis found in the system. 
 
 # Network Client Devices
-These devices are supplied with PoE power and/or interfaced with the network in order to communicate with each other. They control the lighting system either directly, or through one of the Hardware Devices. 
+These devices are supplied with PoE power and/or interfaced with the network in order to communicate with each other. They control the lighting system either directly, or through one of the Hardware Devices. They communicate with the [Hardware Devices](##Hardware-Devices) via the network created by the [Network Infrastructure Devices](##Network-Infrastructure-Devices).
 
 **Note**: None of these devices inherently support PoE - one of the Interface Devices must be used to take a PoE injected ethernet cable and produce separate power (in various form factors) and (normal) Ethernet.
 ## Hardware Control Pi
@@ -17,12 +17,21 @@ This Raspberry Pi is in charge of accepting HTTP messages from the Web-Interface
 
 The Raspberry Pi is connected to a 5-volt relay, which itself is connected to the Hubbel PowerHUBB control device. The 5-volt relay will excite outputs based on the input from the Raspberry Pi, and these outputs will signal to the Hubbel Powerhub what lights to be turned on, according to the rules setup in the PowerHUBB's software See [Hubbel PowerHUBB ](#Asus-Router) for more information. 
 
-The `golang` code that runs on this device is `client2.go`.
+The `golang` code that runs on this device is `client2.go`. This code will start an HTTP server that will listen for requests from client devices. Once a request is recieved, it will extract the `emergencyType` from the recieved POST request. The appropriate GPIO pins (connected to the 5v-relay) will then be set accordingly.
+
 ## Web-Interface Pi
-This Raspberry Pi is one of the two existing control devices that send HTTP requests to the [Hardware Control Pi](##Hardware-Control-Pi) in order to control the lighting system via the network. It's user-interface is a simple Webapp.
+This Raspberry Pi is one of the two existing control devices that send HTTP requests to the [Hardware Control Pi](##Hardware-Control-Pi) in order to control the lighting system via the network. Its user-interface is a simple Webapp.
 
-This Pi has a touchscreen display attached and is enclosed inside a 3D-printed case. The user can signal lighting for different emergencies based on what the user presses on the web-interface. This will send a 
+This Pi has a touchscreen display attached and is enclosed inside a 3D-printed case. The user can signal lighting for different emergencies based on what the user presses on the web-interface. 
 
-The `golang` code that runs on this device is `server.go`. This code will start both the Webapp frontend, which presents the user with 4 emergency types. Once the user chooses a type, the frontend will communicate the message selected to the backend HTTP server, which will then send the recieved emergency type to the [Hardware Control Pi](##Hardware-Control-Pi).
+The `golang` code that runs on this device is `server.go`. This code will start both the Webapp frontend, which presents the user with 4 emergency types. Once the user chooses a type, the frontend will communicate the message selected to the backend HTTP server, which will then send the received emergency type to the [Hardware Control Pi](##Hardware-Control-Pi), where it takes over.
 
 ## Button Pi
+
+This Raspberry Pi is one of the two existing control devices that send HTTP requests to the [Hardware Control Pi](##Hardware-Control-Pi) in order to control the lighting system via the network. Its user-interface is one or more physical buttons.
+
+The `golang` code that runs on this device is `client.go`. The code will monitor the input GPIO pins that are connected physical buttons. Once one of these buttons is pressed, it will then send the received emergency type to the [Hardware Control Pi](##Hardware-Control-Pi), where it takes over.
+
+## Hardware Devices
+These devices are in charge of physically powering or controlling the lighting system.  
+
