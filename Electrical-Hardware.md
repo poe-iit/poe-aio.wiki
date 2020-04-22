@@ -1,1 +1,0 @@
-This page summarizes all the electrical hardware present in the system.
