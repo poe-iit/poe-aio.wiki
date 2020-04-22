@@ -31,7 +31,7 @@ The `golang` code that runs on this device is `server.go`. This code will start 
 
 This Raspberry Pi is one of the two existing control devices that send HTTP requests to the [Hardware Control Pi](##Hardware-Control-Pi) in order to control the lighting system via the network. Its user-interface is one or more physical buttons.
 
-The `golang` code that runs on this device is `client.go`. The code will monitor the input GPIO pins that are connected physical buttons. Once one of these buttons is pressed, it will then send the received emergency type to the [Hardware Control Pi](##Hardware-Control-Pi), where it takes over.
+The `golang` code that runs on this device is `client1.go`. The code will monitor the input GPIO pins that are connected physical buttons. Once one of these buttons is pressed, it will then send the received emergency type to the [Hardware Control Pi](##Hardware-Control-Pi), where it takes over.
 
 # Hardware Devices
 These devices are in charge of physically powering or controlling the lighting system. They are controlled either directly by the [Network Client Devices](#Network-Client-Devices), or by proxy through another Hardware Device. 
