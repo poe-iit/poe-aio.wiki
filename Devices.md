@@ -24,7 +24,7 @@ This Raspberry Pi is one of the two existing control devices that send HTTP requ
 
 This Pi has a touchscreen display attached and is enclosed inside a 3D-printed case. The user can signal lighting for different emergencies based on what the user presses on the web-interface. 
 
-The `golang` code that runs on this device is `server.go`. This code will start both the Webapp frontend, which presents the user with 4 emergency types. Once the user chooses a type, the frontend will communicate the message selected to the backend HTTP server, which will then send the received emergency type to the [Hardware Control Pi](##Hardware-Control-Pi), where it takes over.
+The `golang` code that runs on this device is `server.go`. This code will start both the Webapp frontend, which presents the user with 4 emergency types. Once the user chooses a type, the frontend will communicate the message selected to the backend HTTP server, which will then send the received emergency type to the [Hardware Control Pi](#Hardware-Control-Pi), where it takes over.
 
 ## Button Pi
 
