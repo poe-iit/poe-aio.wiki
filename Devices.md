@@ -1,1 +1,1 @@
-[[https://github.com/poe-iit/POE-wiki/blob/master/CiscoPOESwitchCatalystDigitalBuilding.jpg]
+[[https://github.com/poe-iit/POE-wiki/blob/master/CiscoPOESwitchCatalystDigitalBuilding.jpg]]
