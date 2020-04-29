@@ -60,8 +60,7 @@ To be used to shift the LED control signals produced by the Raspberry Pi from 3v
 
 
 
-## nbsp; Ethernet/USB Raspberry Pi Expansion Board  ##
-<img align="left" alt="alt text" src="https://github.com/poe-iit/POE-wiki/blob/master/ExpansionBoard.jpg" width="30%" height="30%">
+## Ethernet/USB Raspberry Pi Expansion Board  ##
 
 To be used to retrofit the Raspberry Pi Zero (the [Button Pi](#Button-Pi))with both a USB and Ethernet input without overly adding to its size. 
 
