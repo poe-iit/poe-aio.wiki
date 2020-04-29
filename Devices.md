@@ -68,7 +68,6 @@ To be used to retrofit the Raspberry Pi Zero (the [Button Pi](#Button-Pi))with b
 <img align="left" src="https://github.com/poe-iit/POE-wiki/blob/master/SplitterBarrel.jpg" width="30%" height="30%">
 
 These splitters take a PoE injected ethernet cable as an input and provide an Ethernet cable (connected to the associated network) as its first output, and either a 5v MicroUSB or 5v Barrel connector as its second power output. 
-<img align="left" src="https://github.com/poe-iit/POE-wiki/blob/master/SplitterMicroUSB.jpg" width="30%" height="30%">
 
 The MicroUSB variety are used for power devices like the Raspberry Pis, while the barrel output is used alongside the DC power jack adapters to provide a power terminal for less sophisticated components.
 
