@@ -54,7 +54,7 @@ This 16.4ft of individually addressable 5v RGB LEDs is to be used to light up th
 The LEDs are individually addressable to provide the level of control required to lead occupants away from danger. They are addressed through one shared control line, whose signal timing requirements [should be met by a newer Raspberry Pi](https://learn.adafruit.com/neopixels-on-raspberry-pi) when using the [Adafruit CircuitPython Neopixel library](https://github.com/adafruit/Adafruit_CircuitPython_NeoPixel). However, it is important that the control signals are stepped up to 5v using the [3v to 5v Level Shifter](3v-to-5v-Level-Shifter). 
 
 ## 3v to 5v Level Shifter
-<img align="left" src="https://github.com/poe-iit/POE-wiki/blob/master/3vto5v.jpg" width="30%" height="30%">
+<img align="left" src="https://github.com/poe-iit/POE-wiki/blob/master/3vto5v.jpg" width="40%" height="40%">
 
 To be used to shift the LED control signals produced by the Raspberry Pi from 3v to 5v. This is needed since 5v power lines on the LED strips could disrupt a lower voltage control signal. 
 
