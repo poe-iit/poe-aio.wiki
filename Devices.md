@@ -57,6 +57,7 @@ The LEDs are individually addressable to provide the level of control required t
 <img align="left" alt="alt text" src="https://github.com/poe-iit/POE-wiki/blob/master/3vto5v.jpg" width="30%" height="30%">
 
 To be used to shift the LED control signals produced by the Raspberry Pi from 3v to 5v. This is needed since 5v power lines on the LED strips could disrupt a lower voltage control signal.       
+
 ## Ethernet/USB Raspberry Pi Expansion Board
 <img align="left" alt="alt text" src="https://github.com/poe-iit/POE-wiki/blob/master/ExpansionBoard.jpg" width="30%" height="30%">
 
