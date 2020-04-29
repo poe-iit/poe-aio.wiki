@@ -1,7 +1,7 @@
 # Network Infrastructure Devices
 These devices are the prerequisite devices to enable the PoE system. They create a network so that the [Network Client Devices](#Network-Client-Devices) can communicate with each other to manage the [Hardware Devices](#Hardware-Devices).
 ## Cisco Switch
-<img align="left" src="https://github.com/poe-iit/POE-wiki/blob/master/CiscoPOESwitchCatalystDigitalBuilding.jpg" alt="alt text" width="30%" height="30%">
+<img align="left" src="https://github.com/poe-iit/POE-wiki/blob/master/CiscoPOESwitchCatalystDigitalBuilding.jpg" width="30%" height="30%">
 
 This device serves as a PoE injector, supplying any attached PoE capable devices with both power and data connection. Note that this is a switch, not a router: the switch does not deal in the realm of "IP addresses," meaning if the connected devices need to be connected to the internet, a router must be used (i.e. the Asus Router below). 
 
@@ -54,18 +54,27 @@ This 16.4ft of individually addressable 5v RGB LEDs is to be used to light up th
 The LEDs are individually addressable to provide the level of control required to lead occupants away from danger. They are addressed through one shared control line, whose signal timing requirements [should be met by a newer Raspberry Pi](https://learn.adafruit.com/neopixels-on-raspberry-pi) when using the [Adafruit CircuitPython Neopixel library](https://github.com/adafruit/Adafruit_CircuitPython_NeoPixel). However, it is important that the control signals are stepped up to 5v using the [3v to 5v Level Shifter](3v-to-5v-Level-Shifter). 
 
 ## 3v to 5v Level Shifter
+<img align="left" src="https://github.com/poe-iit/POE-wiki/blob/master/3vto5v.jpg" width="30%" height="30%">
+
 To be used to shift the LED control signals produced by the Raspberry Pi from 3v to 5v. This is needed since 5v power lines on the LED strips could disrupt a lower voltage control signal. 
 
 ## Ethernet/USB Raspberry Pi Expansion Board
+<img align="left" src="https://github.com/poe-iit/POE-wiki/blob/master/ExpansionBoard.jpg" width="30%" height="30%">
+
 To be used to retrofit the Raspberry Pi Zero (the [Button Pi](#Button-Pi))with both a USB and Ethernet input without overly adding to its size. 
 
 
 ## Power over Ethernet Splitters
+<img align="left" src="https://github.com/poe-iit/POE-wiki/blob/master/SplitterBarrel.jpg" width="30%" height="30%">
+
 These splitters take a PoE injected ethernet cable as an input and provide an Ethernet cable (connected to the associated network) as its first output, and either a 5v MicroUSB or 5v Barrel connector as its second power output. 
+<img align="left" src="https://github.com/poe-iit/POE-wiki/blob/master/SplitterMicroUSB.jpg" width="30%" height="30%">
 
 The MicroUSB variety are used for power devices like the Raspberry Pis, while the barrel output is used alongside the DC power jack adapters to provide a power terminal for less sophisticated components.
 
 ## DC Power Jack Adapters
+<img align="left" src="https://github.com/poe-iit/POE-wiki/blob/master/BarrelJack.jpg" width="30%" height="30%">
+
 These simply take a 5v (or up to 12V) barrel connector input from the Barrel [Power over Ethernet Splitters](#Power-over-Ethernet-Splitters) and provide accessible terminals for powering the LED strips, 3v to 5v Level Shifter, or any other 5v device without a standard power port. 
 
 
