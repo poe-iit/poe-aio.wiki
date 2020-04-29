@@ -47,6 +47,8 @@ The PowerHUBB physically powers lights and is itself powered through PoE (check?
 
 TODO: More information here if it doesn't get replaced.
 ## RGB LED Strips
+<img align="left" src="https://github.com/poe-iit/POE-wiki/blob/master/LEDStrips.jpg" alt="alt text" width="30%" height="30%">
+
 This 16.4ft of individually addressable 5v RGB LEDs is to be used to light up the second prototype to showcase the emergency lighting system. 
 
 The LEDs are individually addressable to provide the level of control required to lead occupants away from danger. They are addressed through one shared control line, whose signal timing requirements [should be met by a newer Raspberry Pi](https://learn.adafruit.com/neopixels-on-raspberry-pi) when using the [Adafruit CircuitPython Neopixel library](https://github.com/adafruit/Adafruit_CircuitPython_NeoPixel). However, it is important that the control signals are stepped up to 5v using the [3v to 5v Level Shifter](3v-to-5v-Level-Shifter). 
