@@ -2,6 +2,7 @@
 These devices are the prerequisite devices to enable the PoE system. They create a network so that the [Network Client Devices](#Network-Client-Devices) can communicate with each other to manage the [Hardware Devices](#Hardware-Devices).
 ## Cisco Switch
 <img src="https://github.com/poe-iit/POE-wiki/blob/master/CiscoPOESwitchCatalystDigitalBuilding.jpg" alt="alt text" width="30%" height="30%">
+
 This device serves as a PoE injector, supplying any attached PoE capable devices with both power and data connection. Note that this is a switch, not a router: the switch does not deal in the realm of "IP addresses," meaning if the connected devices need to be connected to the internet, a router must be used (i.e. the Asus Router below). 
 
 ## Asus Router
