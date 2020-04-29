@@ -29,7 +29,7 @@ The `golang` code that runs on this device is `server.go`. This code will start 
 
 ## Button Pi
 
-This Raspberry Pi is one of the two existing control devices that send HTTP requests to the [Hardware Control Pi](##Hardware-Control-Pi) in order to control the lighting system via the network. Its user-interface is one or more physical buttons.
+This Raspberry Pi is one of the two existing control devices that send HTTP requests to the [Hardware Control Pi](##Hardware-Control-Pi) in order to control the lighting system via the network. Its user-interface is one or more physical buttons. It is also the only Raspberry Pi Zero currently being used. 
 
 The `golang` code that runs on this device is `client1.go`. The code will monitor the input GPIO pins that are connected physical buttons. Once one of these buttons is pressed, it will then send the received emergency type to the [Hardware Control Pi](##Hardware-Control-Pi), where it takes over.
 
@@ -44,14 +44,24 @@ This device is controlled via various control pins. These control pins can trigg
 The PowerHUBB physically powers lights and is itself powered through PoE (check?). It is the foundation for the original prototype, where it was used to trigger appropriate LED strips of different color according to an Emergency Type. It is being considered for replacement due to its inability to provide the control signals for the RGB LED strip(s) in the second prototype. 
 
 TODO: More information here if it doesn't get replaced.
+## RGB LED Strips
+This 16.4ft of individually addressable 5v RGB LEDs is to be used to light up the second prototype to showcase the emergency lighting system. 
 
+The LEDs are individually addressable to provide the level of control required to lead occupants away from danger. They are addressed through one shared control line, whose signal timing requirements [should be met by a newer Raspberry Pi](https://learn.adafruit.com/neopixels-on-raspberry-pi) when using the [Adafruit CircuitPython Neopixel library](https://github.com/adafruit/Adafruit_CircuitPython_NeoPixel). However, it is important that the control signals are stepped up to 5v using the [3v to 5v Level Shifter](3v-to-5v-Level-Shifter). 
 
+## 3v to 5v Level Shifter
+To be used to shift the LED control signals produced by the Raspberry Pi from 3v to 5v. This is needed since 5v power lines on the LED strips could disrupt a lower voltage control signal. 
+
+## Ethernet/USB Raspberry Pi Expansion Board
+To be used to retrofit the Raspberry Pi Zero (the [Button Pi](#Button-Pi))with both a USB and Ethernet input without overly adding to its size. 
 
 
 ## Power over Ethernet Splitters
 These splitters take a PoE injected ethernet cable as an input and provide an Ethernet cable (connected to the associated network) as its first output, and either a 5v MicroUSB or 5v Barrel connector as its second power output. 
 
-The MicroUSB variety are used for power devices like the Raspberry Pis or an Arduino, while the barrel output is used alongside the DC power jack adapters to provide a power terminal for less sophisticated components.
+The MicroUSB variety are used for power devices like the Raspberry Pis, while the barrel output is used alongside the DC power jack adapters to provide a power terminal for less sophisticated components.
 
 ## DC Power Jack Adapters
-These simply take a 5v (or up to 12V) barrel connector input from the Barrel [Power over Ethernet Splitters](#Power-over-Ethernet-Splitters)
+These simply take a 5v (or up to 12V) barrel connector input from the Barrel [Power over Ethernet Splitters](#Power-over-Ethernet-Splitters) and provide accessible terminals for powering the LED strips, 3v to 5v Level Shifter, or any other 5v device without a standard power port. 
+
+
