@@ -46,4 +46,12 @@ The PowerHUBB physically powers lights and is itself powered through PoE (check?
 TODO: More information here if it doesn't get replaced.
 
 
-## Prototype v2
+
+
+## Power over Ethernet Splitters
+These splitters take a PoE injected ethernet cable as an input and provide an Ethernet cable (connected to the associated network) as its first output, and either a 5v MicroUSB or 5v Barrel connector as its second power output. 
+
+The MicroUSB variety are used for power devices like the Raspberry Pis or an Arduino, while the barrel output is used alongside the DC power jack adapters to provide a power terminal for less sophisticated components.
+
+## DC Power Jack Adapters
+These simply take a 5v (or up to 12V) barrel connector input from the Barrel [Power over Ethernet Splitters](#Power-over-Ethernet-Splitters)
